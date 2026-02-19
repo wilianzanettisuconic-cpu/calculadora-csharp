@@ -1,0 +1,14 @@
+C:\Users\Iandr\Socorro\bin\Debug\net10.0\Socorro.exe
+C:\Users\Iandr\Socorro\bin\Debug\net10.0\Socorro.deps.json
+C:\Users\Iandr\Socorro\bin\Debug\net10.0\Socorro.runtimeconfig.json
+C:\Users\Iandr\Socorro\bin\Debug\net10.0\Socorro.dll
+C:\Users\Iandr\Socorro\bin\Debug\net10.0\Socorro.pdb
+C:\Users\Iandr\Socorro\obj\Debug\net10.0\Socorro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Iandr\Socorro\obj\Debug\net10.0\Socorro.AssemblyInfoInputs.cache
+C:\Users\Iandr\Socorro\obj\Debug\net10.0\Socorro.AssemblyInfo.cs
+C:\Users\Iandr\Socorro\obj\Debug\net10.0\Socorro.csproj.CoreCompileInputs.cache
+C:\Users\Iandr\Socorro\obj\Debug\net10.0\Socorro.dll
+C:\Users\Iandr\Socorro\obj\Debug\net10.0\refint\Socorro.dll
+C:\Users\Iandr\Socorro\obj\Debug\net10.0\Socorro.pdb
+C:\Users\Iandr\Socorro\obj\Debug\net10.0\Socorro.genruntimeconfig.cache
+C:\Users\Iandr\Socorro\obj\Debug\net10.0\ref\Socorro.dll
